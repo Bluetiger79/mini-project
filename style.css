@@ -245,11 +245,15 @@ SOCIAL
   margin-bottom: 24px;  
 }
 
-*/ 
+/*
 
 CONTACT
 
 */
+
+.section {
+  width: 100%;
+}
 
 .section__card--contact {
   border: 1.5px dashed #c231c2;
@@ -259,7 +263,7 @@ CONTACT
 
 form {
   width: 100%;
-  max-width: 600%;
+  max-width: 600px;
   display: flex;
   flex-direction: column;
   margin: 0 auto;
@@ -275,7 +279,7 @@ input, textarea {
   border-radius: 6px;
 }
 
-*/
+/*
 
 
 FOOTER
@@ -359,7 +363,7 @@ SMALL SCREEN
   }
 
   input, textarea {
-    width: 400px;
+    width: 400%;
   }
 }
 
